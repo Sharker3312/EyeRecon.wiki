@@ -5,7 +5,7 @@ Welcome to the EyeRecon wiki!
 ```
 ./eyerecon.sh -d <domain> 
 ```
-*Subdomains enumarations  with screenshoot
+* Subdomains enumarations  with screenshoot
 ```
 ./eyerecon.sh -d domain -s 1
 ```
